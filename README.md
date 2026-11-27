@@ -4,7 +4,7 @@
 <p align="center">
   <img
     src="cozy-banner.gif"
-    width="100%"
+    width="70%"
     height="20%"
     alt="Cozy animated pixel-art coding workspace"
   />
