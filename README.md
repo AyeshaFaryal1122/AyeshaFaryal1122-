@@ -12,7 +12,7 @@
 <h2 align="center">🍩 Hey there! I'm Ayesha Faryal.</h2>
 
 <p align="center">
-  <b>AI Undergraduate @ FAST-NUCES | 5th Semester</b>
+  <b>AI Undergraduate @ FAST-NUCES</b>
 </p>
 
 <p align="center">
